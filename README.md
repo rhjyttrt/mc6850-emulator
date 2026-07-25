@@ -9,7 +9,7 @@ Motorola MC6850 ACIA hardware emulator implemented in pure AVR assembly for ATme
 - **Compiler:** AVR-GCC with GNU Assembler
 
 ## Features
-- **Pre-Decode Bus Architecture:** Responds to bus read cycles in **< 100 ns** ($t_{DDR}$) using $E=0$ phase staging.
+- **Pre Decode Bus Architecture:** Responds to bus read cycles in **< 100 ns** ($t_{DDR}$) using $E=0$ phase staging.
 - **Hardware USART Bridging:** Maps MC6850 control register divide ratios directly to ATmega hardware baud rates.
-- **Emulated Open-Drain IRQ:** Toggles data direction registers (`DDRC`) to emulate physical open-collector output.
-- **Hardware Handshaking:** Full active-low hardware parsing for $\overline{CTS}$, $\overline{DCD}$, and $\overline{RTS}$.
+- **Emulated Open Drain IRQ:** Toggles data direction registers (`DDRC`) to emulate physical open collector output.
+- **Hardware Handshaking:** Full active low hardware parsing for $\overline{CTS}$, $\overline{DCD}$, and $\overline{RTS}$.
